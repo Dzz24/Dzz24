@@ -1,8 +1,3 @@
-<!-- Header Banner -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E1B4B,100:38BDF8&height=230&section=header&text=Dzikri%20Fakhry&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=Informatics%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20%26%20Mobile&descAlignY=58&descSize=18&animation=fadeIn" alt="Dzikri Fakhry Banner" />
-</p>
-
 <!-- Animated Tagline -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Informatics+Undergraduate+%40+Universitas+Padjadjaran;Building+Applied+Machine+Learning+%26+Medical+AI;Full-Stack+Web+%26+Cross-Platform+Mobile+Developer;RDAT+Bureau+%E2%80%94+BEM+Kema+FMIPA+Unpad" alt="Typing SVG" />
