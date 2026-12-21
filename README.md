@@ -1,21 +1,25 @@
+<!-- Header Banner -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E1B4B,100:38BDF8&height=230&section=header&text=Dzikri%20Fakhry&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=Informatics%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20%26%20Mobile&descAlignY=58&descSize=18&animation=fadeIn" alt="Dzikri Fakhry Banner" />
+</p>
 
+<!-- Animated Tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Informatics+Undergraduate+%40+Universitas+Padjadjaran;Building+Applied+Machine+Learning+%26+Medical+AI;Full-Stack+Web+%26+Cross-Platform+Mobile+Developer;RDAT+Bureau+%E2%80%94+BEM+Kema+FMIPA+Unpad" alt="Typing SVG" />
+</p>
 
 <!-- Quick Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dzz24&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/dzikri-fakhry/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dzikrifakhriy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Dzz24&label=PROFILE+VIEWS&color=70A5FD&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Bandung%2C%20Indonesia-1A1B27?style=for-the-badge&logo=googlemaps&logoColor=70A5FD" alt="Location" />
+  <img src="https://img.shields.io/badge/Universitas%20Padjadjaran-1A1B27?style=for-the-badge&logo=academia&logoColor=BF91F3" alt="Universitas Padjadjaran" />
 </p>
 
 ---
 
 ### About Me
 
-I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran (FMIPA Unpad)** focused on building practical machine learning systems and reliable full-stack applications. My work spans from explainable medical imaging models to campus web platforms and accessible mobile apps.
+I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran (FMIPA Unpad)** focused on building practical machine learning systems and reliable full-stack applications. My work spans from cloud-deployed medical imaging models to campus web platforms and accessible mobile apps.
 
 <table>
   <tr>
@@ -26,7 +30,7 @@ I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran
         <sub>B.Sc. in Informatics · Faculty of Mathematics and Natural Sciences (FMIPA)</sub>
       </p>
       <ul>
-        <li><strong>Applied AI &amp; Machine Learning</strong> — Deep learning, computer vision, and explainable medical imaging (Grad-CAM XAI).</li>
+        <li><strong>Applied AI &amp; Machine Learning</strong> — Computer vision, deep learning, and medical imaging classification.</li>
         <li><strong>Full-Stack Web Engineering</strong> — Production-ready interfaces and APIs with React, TypeScript, Express, and PostgreSQL.</li>
         <li><strong>Cross-Platform Mobile</strong> — Accessible mobile applications built with Flutter and Dart.</li>
       </ul>
@@ -56,85 +60,60 @@ I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran
 
 ---
 
-### Experience & Highlights
-
-| Role | Organization / Program | Focus & Output |
-| :--- | :--- | :--- |
-<!-- Uncomment and edit below if you want to highlight your current internship or work role:
-| **Intern — Role Title** | **Company Name** | Key project, technical stack, and measurable impact. |
--->
-| **Staff — RDAT Bureau** | **BEM Kema FMIPA Unpad** | Conducted faculty-wide data collection, statistical analysis, and technology initiatives supporting student decision-making. |
-| **Team Member** | **Samsung Solve for Tomorrow** | Represented Universitas Padjadjaran under faculty mentorship to prototype technology-driven solutions for real community challenges. |
-| **Participant** | **Samsung Innovation Campus (Batch 6)** | Completed applied AI, IoT, and software prototyping training focused on end-to-end problem solving. |
-
----
-
 ### Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dzz24/BankSoalUnpad">
-        <img width="100%" src="assets/project-banksoal.svg" alt="Bank Soal Unpad Preview" />
-      </a>
-      <h4><a href="https://github.com/Dzz24/BankSoalUnpad">Bank Soal Unpad</a></h4>
-      <p>Full-stack academic question-bank platform for Universitas Padjadjaran featuring peer review workflows, version tracking, AI-assisted question generation, Classical Test Theory (CTT) psychometric analysis, and exam-package assembly.</p>
+      <h3><a href="https://github.com/Dzz24/BankSoalUnpad">Bank Soal Unpad</a></h3>
+      <p>Academic question-bank platform for Universitas Padjadjaran covering authoring, peer review workflows, version tracking, and exam-package assembly.</p>
       <p>
-        <code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Express 5</code> <code>PostgreSQL</code>
+        <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Express</code> <code>PostgreSQL</code>
       </p>
       <p>
         <a href="https://bank-soal-unpad.vercel.app">
-          <img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=flat-square&logo=vercel&logoColor=0B0F19" alt="Live Demo" />
+          <img src="https://img.shields.io/badge/Live_Demo-70A5FD?style=flat-square&logo=vercel&logoColor=0D1117" alt="Live Demo" />
         </a>
         <a href="https://github.com/Dzz24/BankSoalUnpad">
-          <img src="https://img.shields.io/badge/Repository-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repository" />
+          <img src="https://img.shields.io/badge/Repository-1A1B27?style=flat-square&logo=github&logoColor=white" alt="Repo" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dzz24/TuturTangan">
-        <img width="100%" src="assets/project-tuturtangan.svg" alt="TuturTangan Preview" />
-      </a>
-      <h4><a href="https://github.com/Dzz24/TuturTangan">TuturTangan</a></h4>
-      <p>6-module mobile platform supporting BISINDO (Indonesian Sign Language) communication and learning aligned with <strong>SDG 10</strong>—combining vocabulary quizzes, real-time speech-to-text, interpreter (JBI) booking, role-based access, and a Deaf-friendly directory.</p>
+      <h3><a href="https://github.com/Dzz24/TuturTangan">TuturTangan</a></h3>
+      <p>Mobile app supporting BISINDO (Indonesian Sign Language) communication and learning for the Deaf community—with vocabulary quizzes, real-time speech-to-text, interpreter booking, and an inclusive venue directory.</p>
       <p>
         <code>Flutter</code> <code>Dart</code> <code>PostgreSQL</code> <code>SDG 10</code>
       </p>
       <p>
         <a href="https://github.com/Dzz24/TuturTangan">
-          <img src="https://img.shields.io/badge/Repository-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repository" />
+          <img src="https://img.shields.io/badge/Repository-1A1B27?style=flat-square&logo=github&logoColor=white" alt="Repo" />
         </a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dzz24/TumourLens">
-        <img width="100%" src="assets/project-tumourlens.svg" alt="TumourLens Preview" />
-      </a>
-      <h4><a href="https://github.com/Dzz24/TumourLens">TumourLens (NeuroVision)</a></h4>
-      <p>Deep learning web application for <strong>4-class brain MRI classification</strong> (<em>Glioma, Meningioma, Pituitary, No Tumor</em>) using a custom CNN (224×224) paired with <strong>Grad-CAM Explainable AI</strong> heatmaps for transparent visual interpretation.</p>
+      <h3><a href="https://github.com/Dzz24/Asclepius-Skin-AI">Asclepius Skin AI</a></h3>
+      <p>Cloud-based deep learning application deployed on Google Cloud for early skin cancer screening, classifying dermatological images for fast and accessible triage.</p>
       <p>
-        <code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>Streamlit</code>
+        <code>TensorFlow</code> <code>Deep Learning</code> <code>Google Cloud</code>
       </p>
       <p>
-        <a href="https://github.com/Dzz24/TumourLens">
-          <img src="https://img.shields.io/badge/Repository-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repository" />
+        <a href="https://github.com/Dzz24/Asclepius-Skin-AI">
+          <img src="https://img.shields.io/badge/Repository-1A1B27?style=flat-square&logo=github&logoColor=white" alt="Repo" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dzz24/Asclepius-Skin-AI">
-        <img width="100%" src="assets/project-asclepius.svg" alt="Asclepius Skin AI Preview" />
-      </a>
-      <h4><a href="https://github.com/Dzz24/Asclepius-Skin-AI">Asclepius Skin AI</a></h4>
-      <p>Cloud-based medical screening application deployed on <strong>Google Cloud</strong> leveraging deep learning image classification to distinguish cancerous and non-cancerous skin lesions for fast, scalable triage.</p>
+      <h3><a href="https://github.com/Dzz24/TumourLens">TumourLens</a></h3>
+      <p>Interactive deep learning web application for classifying brain tumors from MRI scans, built to make model inference accessible through a clean browser interface.</p>
       <p>
-        <code>TensorFlow</code> <code>Deep Learning</code> <code>Google Cloud</code> <code>Medical AI</code>
+        <code>Python</code> <code>TensorFlow</code> <code>Streamlit</code> <code>Computer Vision</code>
       </p>
       <p>
-        <a href="https://github.com/Dzz24/Asclepius-Skin-AI">
-          <img src="https://img.shields.io/badge/Repository-1E293B?style=flat-square&logo=github&logoColor=white" alt="Repository" />
+        <a href="https://github.com/Dzz24/TumourLens">
+          <img src="https://img.shields.io/badge/Repository-1A1B27?style=flat-square&logo=github&logoColor=white" alt="Repo" />
         </a>
       </p>
     </td>
@@ -147,53 +126,32 @@ I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran
 
 <div align="center">
 
-**AI, Machine Learning &amp; Cloud**
+**AI, Machine Learning & Cloud**
 <br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp&theme=dark" alt="AI and Cloud Stack" />
-</picture>
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,gcp&theme=dark" alt="AI and Cloud Stack" />
 
 <br /><br />
 
-**Full-Stack Web &amp; Database**
+**Full-Stack Web & Database**
 <br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,postgres,html,css&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,postgres,html,css&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,postgres,html,css&theme=dark" alt="Web Stack" />
-</picture>
+<img src="https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,postgres,html,css&theme=dark" alt="Web Stack" />
 
 <br /><br />
 
-**Mobile, Core Languages &amp; Tools**
+**Mobile, Core Languages & Tools**
 <br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,java,cpp,git,figma,vercel&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,java,cpp,git,figma,vercel&theme=light" />
-  <img src="https://skillicons.dev/icons?i=flutter,dart,java,cpp,git,figma,vercel&theme=dark" alt="Mobile and Tools Stack" />
-</picture>
+<img src="https://skillicons.dev/icons?i=flutter,dart,java,cpp,git,figma,vercel&theme=dark" alt="Mobile and Tools Stack" />
 
 </div>
 
 ---
 
-### GitHub Activity
+### GitHub Analytics
 
-<!-- Adaptive Single-Card GitHub Summary (Zero Redundancy) -->
-<!-- After adding METRICS_TOKEN secret and running metrics.yml, you can swap this block with:
-<p align="center"><img width="88%" src="assets/github-metrics.svg" alt="Dzikri Fakhry GitHub Metrics" /></p>
--->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dzz24&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dzz24&theme=default" />
-    <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dzz24&theme=tokyonight" alt="Dzikri Fakhry GitHub Profile Summary" />
-  </picture>
+  <img width="90%" src="assets/github-metrics.svg" alt="Dzikri Fakhry GitHub Metrics" />
 </p>
 
-<!-- Adaptive Contribution Snake generated automatically by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dzz24/Dzz24/output/github-snake-dark.svg" />
@@ -218,11 +176,7 @@ I'm **Dzikri Fakhry**, an Informatics undergraduate at **Universitas Padjadjaran
   </a>
 </p>
 
-<!-- Adaptive Footer Banner (Dark & Light Mode) -->
+<!-- Footer Banner -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img width="100%" src="assets/footer-dark.svg" alt="Dzikri Fakhry Footer" />
-  </picture>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,55:1E1B4B,100:0D1117&height=110&section=footer" alt="Footer Wave" />
 </p>
