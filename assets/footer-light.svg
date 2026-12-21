@@ -1,0 +1,24 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dzikri Fakhry Footer">
+  <defs>
+    <linearGradient id="fBgLight" x1="0" y1="0" x2="1200" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="fAccentLight" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <clipPath id="fClipLight">
+      <rect x="0" y="0" width="1200" height="72" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClipLight)">
+    <rect width="1200" height="72" fill="url(#fBgLight)" />
+    <rect x="0" y="69" width="1200" height="3" fill="url(#fAccentLight)" />
+    <text x="40" y="41" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">DZIKRI FAKHRY  ·  @Dzz24</text>
+    <text x="1160" y="41" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Built with precision in Bandung, Indonesia</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="13.5" stroke="#CBD5E1" stroke-width="1.5" />
+</svg>

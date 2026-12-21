@@ -1,0 +1,50 @@
+name: Generate GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check METRICS_TOKEN secret
+        id: check_token
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -n "$METRICS_TOKEN" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::METRICS_TOKEN secret is not configured yet. Add a Personal Access Token as METRICS_TOKEN in Settings > Secrets and variables > Actions to generate assets/github-metrics.svg."
+          fi
+
+      - name: Render self-hosted GitHub metrics SVG
+        if: steps.check_token.outputs.configured == 'true'
+        uses: lowlighter/metrics@latest
+        with:
+          user: Dzz24
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: assets/github-metrics.svg
+          committer_branch: main
+          config_timezone: Asia/Jakarta
+          config_twemoji: yes
+          base: header, repositories
+          base_indepth: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
+          plugin_languages_analysis_timeout: 15
