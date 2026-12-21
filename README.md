@@ -1,11 +1,4 @@
-<!-- Adaptive Hero Banner (Dark & Light Mode) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img width="100%" src="assets/hero-dark.svg" alt="Dzikri Fakhry — Informatics, Machine Learning, Full-Stack and Mobile Engineering" />
-  </picture>
-</p>
+
 
 <!-- Quick Badges -->
 <p align="center">
